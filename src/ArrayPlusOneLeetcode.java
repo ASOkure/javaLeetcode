@@ -16,16 +16,17 @@ public class ArrayPlusOneLeetcode {
 
             if (digits[i] < 10) {
 
-               return  digits;
+                return digits;
 
             }
 
-      digits[i] = 0;
+            digits[i] = 0;
 
         }
-     if(digits[digits.length + 1] >  10 ){
+        if (digits[digits.length + 1] > 10) {
 
-         digits[0] = 1;
+            digits[0] = 1;
 
-     }
+        }
 
+    }
